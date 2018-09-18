@@ -19,18 +19,11 @@ Cadastrar Metas,Consultar Tabela de Motos.
 
 
 ## [RF-Produzir Relatório]
-O usuário logado poderá produzir relatório várias vezes durante o mês. O relatório irá consistir em um gráfico de pontos e linhas simples com um número de depósitos em um intervalo de tempo escolhido pelo usuário. O cálculo da meta do mês deverá ser   
-
-
-Caso ocorra a falta do campo o sistema deverá:
-* **na falta de moto** o sistema assumirá que a quantia em caixa para o item moto está zerada e pedirá ao usuário preencher o campo saldo com o valor da moto atualizada.
-
+O usuário logado poderá produzir relatório várias vezes durante o mês. O relatório irá consistir em um gráfico de pontos e linhas simples com um número de depósitos em um intervalo de tempo escolhido pelo usuário. A meta de receita do mês deverá ser mostrada no relatório.
 
 ### Dependência
 Login,Consultar Tabela de Motos.
  
-
-
 
 ## [RF-Atualizar saldo ]
 O usuário logado poderá atualizar o seu saldo várias vezes durante o mês. O sistema deverá produzir o relatório de situação financeira a cada atualização de saldo. 
@@ -67,12 +60,11 @@ Login, Consultar Tabela de Motos.
 O usuário logado poderá atualizar a sua moto várias vezes durante o mês. Na falta de moto no banco de dados, o sistema deve prosseguir com **[RF-Atualizar saldo ]**
 
 ### Dependência
+nenhuma.
+
+## [RF-Consultar Tabela de Motos]
+O usuário logado poderá consultar a tabela de motos FIPE.
+### Dependência
 Login, Produzir Relatório,Atualizar saldo.
-
-
-
-
-
-
 
 
