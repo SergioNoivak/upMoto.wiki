@@ -6,5 +6,4 @@ O objetivo desse documento é planejar o desenvolvimento de um aplicativo para d
 
 O usuário deverá se logar no sistema com seu email e senha.
 ### Dependência
-
 nenhuma. 
