@@ -8,20 +8,35 @@ O usuário deverá se logar no sistema com seu email e senha.
 nenhuma. 
 
 ## [RF-Cadastrar usuário]
-O usuário poderá se cadastrar, na primeira etapa, que deve ser obrigatória, com um email e senha. Depois na segunda etapa deve entrar com a sua moto atual e valor em poupança. Na segunda etapa os campos serão opcionais. Caso ocorra a falta de um campo o sistema deverá:
+O usuário poderá se cadastrar, na primeira etapa, que deve ser obrigatória, com um email e senha. Depois na segunda etapa deve entrar com a sua moto atual e valor em saldo. Na segunda etapa os campos serão opcionais. Caso ocorra a falta de um campo o sistema deverá:
 * **na falta de moto** o sistema assumirá que a quantia em caixa para o item moto está zerada.
-* **na falta de poupança** o sistema assumirá que a quantia em caixa para o item poupança está zerada, e o sistema deverá recomendar a criação de uma poupança.
+* **na falta de saldo** o sistema assumirá que a quantia em caixa para o item saldo está zerado, e o sistema deverá recomendar a criação de um saldo.
 
-Se a moto do usuário não constar na base de dados o sistema deve solicitar que o cliente preencha o valor de venda da moto no item poupança, se isso não for feito será assumido valor zero para o caixa de ambos os itens.
+Se a moto do usuário não constar na base de dados o sistema deve solicitar que o cliente preencha o valor de venda da moto no item saldo, se isso não for feito será assumido valor zero para o caixa de ambos os itens.
 
 ### Dependência
 nenhuma. 
 
-## [RF-Atualizar saldo de poupança]
-O usuário logado poderá atualizar o seu saldo em poupança várias vezes durante o mês. O sistema deverá produzir o relatório de situação financeira a cada atualização de saldo. 
+## [RF-Atualizar saldo ]
+O usuário logado poderá atualizar o seu saldo várias vezes durante o mês. O sistema deverá produzir o relatório de situação financeira a cada atualização de saldo. 
 
 ### Dependência
-Login. 
+Login, Produzir Relatório.
+
+
+## [RF-Atualizar moto]
+O usuário logado poderá atualizar a sua moto várias vezes durante o mês. O sistema deverá produzir o relatório de situação financeira a cada atualização de moto. O sistema deverá recomendar ao usuário a depositar no saldo 10%  em caso de negociação com receita. Caso a negociação for despesa, o sistema deve sugerir que o usuário desconte do saldo o valor de despesa.
+
+Caso ocorra a falta do campo o sistema deverá:
+* **na falta de moto** o sistema assumirá que a quantia em caixa para o item moto está zerada e pedirá ao usuário preencher o campo saldo com o valor da moto atualizada.
+
+
+### Dependência
+Login, Produzir Relatório.
+ 
+
+
+
 
 
 
