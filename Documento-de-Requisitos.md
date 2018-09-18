@@ -56,9 +56,15 @@ O usuário não logado deverá cadastrar a sua meta final, que será uma moto. O
 ### Dependência
 Login, Consultar Tabela de Motos.
 
+## [RF-Atualizar Meta ]
+O usuário não logado poderá atualizar a sua meta final, que será uma moto, várias vezes. O sistema deverá produzir o relatório de situação financeira a cada atualização. 
+
+### Dependência
+Login, Consultar Tabela de Motos.
+
 
 ## [RF-Atualizar moto]
-O usuário logado poderá atualizar a sua moto várias vezes durante o mês. Na falta de moto o sistema deve prosseguir com **[RF-Atualizar saldo ]**
+O usuário logado poderá atualizar a sua moto várias vezes durante o mês. Na falta de moto no banco de dados, o sistema deve prosseguir com **[RF-Atualizar saldo ]**
 
 ### Dependência
 Login, Produzir Relatório,Atualizar saldo.
