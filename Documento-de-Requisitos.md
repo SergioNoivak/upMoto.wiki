@@ -15,7 +15,7 @@ O usuário poderá se cadastrar, na primeira etapa, que deve ser obrigatória, c
 Se a moto do usuário não constar na base de dados o sistema deve solicitar que o cliente preencha o valor de venda da moto no item saldo, se isso não for feito será assumido valor zero para o caixa de ambos os itens.
 Na terceira etapa o usuário deverá preencher as metas que serão descritas no requisito **[RF-Cadastrar Metas]**
 ### Dependência
-Cadastrar Metas. 
+Cadastrar Metas,Consultar Tabela de Motos.
 
 
 ## [RF-Produzir Relatório]
@@ -27,7 +27,7 @@ Caso ocorra a falta do campo o sistema deverá:
 
 
 ### Dependência
-Login, Produzir Relatório.
+Login,Consultar Tabela de Motos.
  
 
 
@@ -47,8 +47,22 @@ Caso ocorra a falta do campo o sistema deverá:
 
 
 ### Dependência
-Login, Produzir Relatório.
+Login, Produzir Relatório,.
  
+
+## [RF-Cadastrar Meta ]
+O usuário não logado deverá cadastrar a sua meta final, que será uma moto. O sistema deverá produzir o relatório de situação financeira a cada atualização de saldo. 
+
+### Dependência
+Login, Consultar Tabela de Motos.
+
+
+## [RF-Atualizar moto]
+O usuário logado poderá atualizar a sua moto várias vezes durante o mês. Na falta de moto o sistema deve prosseguir com **[RF-Atualizar saldo ]**
+
+### Dependência
+Login, Produzir Relatório,Atualizar saldo.
+
 
 
 
