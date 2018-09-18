@@ -13,9 +13,24 @@ O usuário poderá se cadastrar, na primeira etapa, que deve ser obrigatória, c
 * **na falta de saldo** o sistema assumirá que a quantia em caixa para o item saldo está zerado, e o sistema deverá recomendar a criação de um saldo.
 
 Se a moto do usuário não constar na base de dados o sistema deve solicitar que o cliente preencha o valor de venda da moto no item saldo, se isso não for feito será assumido valor zero para o caixa de ambos os itens.
+Na terceira etapa o usuário deverá preencher as metas que serão descritas no requisito **[RF-Cadastrar Metas]**
+### Dependência
+Cadastrar Metas. 
+
+
+## [RF-Produzir Relatório]
+O usuário logado poderá produzir relatório várias vezes durante o mês. O relatório irá consistir em um gráfico de pontos e linhas simples com um número de depósitos em um intervalo de tempo escolhido pelo usuário. O cálculo da meta do mês deverá ser   
+
+
+Caso ocorra a falta do campo o sistema deverá:
+* **na falta de moto** o sistema assumirá que a quantia em caixa para o item moto está zerada e pedirá ao usuário preencher o campo saldo com o valor da moto atualizada.
+
 
 ### Dependência
-nenhuma. 
+Login, Produzir Relatório.
+ 
+
+
 
 ## [RF-Atualizar saldo ]
 O usuário logado poderá atualizar o seu saldo várias vezes durante o mês. O sistema deverá produzir o relatório de situação financeira a cada atualização de saldo. 
